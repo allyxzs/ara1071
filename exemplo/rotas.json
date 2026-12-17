@@ -1,0 +1,38 @@
+{
+  "consumption_km_l": 12.0,
+  "fuel_price": 6.0,
+  "routes": [
+    {
+      "distance_km": 420,
+      "minutes": 330,
+      "pavement": 8.5,
+      "route": "Coastal Highway",
+      "stops": 3,
+      "toll": 48.0
+    },
+    {
+      "distance_km": 365,
+      "minutes": 360,
+      "pavement": 6.0,
+      "route": "Highland Pass",
+      "stops": 2,
+      "toll": 12.0
+    },
+    {
+      "distance_km": 390,
+      "minutes": 315,
+      "pavement": 9.2,
+      "route": "River Valley Road",
+      "stops": 4,
+      "toll": 30.0
+    },
+    {
+      "distance_km": 340,
+      "minutes": 430,
+      "pavement": 4.0,
+      "route": "Old Town Shortcut",
+      "stops": 1,
+      "toll": 0.0
+    }
+  ]
+}
